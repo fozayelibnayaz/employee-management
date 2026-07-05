@@ -10,6 +10,9 @@ Professional command-line application for managing employee records using SQLite
 - CSV import/export support
 - Clean, modular OOP design
 - Comprehensive logging
+- Pagination support
+- Unit tests
+- Docker support
 
 ## Requirements
 
@@ -18,7 +21,7 @@ Professional command-line application for managing employee records using SQLite
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/fozayelibnayaz/employee-management.git
 cd employee_management
 ```
 
@@ -48,6 +51,11 @@ python3 app.py add \
 python3 app.py view
 ```
 
+### View with Pagination
+```bash
+python3 app.py view --page 1 --limit 10
+```
+
 ### Search Employees
 ```bash
 python3 app.py search "john"
@@ -74,15 +82,33 @@ python3 app.py export employees_backup.csv
 python3 app.py import new_employees.csv
 ```
 
+## Unit Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
+
+## Docker Support
+
+Build and run:
+
+```bash
+docker build -t employee-manager .
+docker run --rm employee-manager
+```
+
 ## Project Structure
 
 ```
 employee_management/
 ├── employee.py          # Domain model with validation
-├── database.py          # SQLite repository & CRUD
+├── database.py          # SQLite repository & CRUD + CSV
 ├── app.py               # CLI entrypoint using argparse
+├── Dockerfile           # Docker support
 ├── requirements.txt
 ├── README.md
+├── tests/
+│   └── test_employee.py # Unit tests
 └── employees.db         # Auto-generated
 ```
 

@@ -48,6 +48,13 @@ def add_employee_command(args, db: DatabaseManager) -> None:
 
 def view_employees_command(args, db: DatabaseManager) -> None:
     employees = db.get_all_employees()
+
+    # Pagination support
+    if args.page is not None and args.limit is not None:
+        start = (args.page - 1) * args.limit
+        end = start + args.limit
+        employees = employees[start:end]
+
     display_employees(employees)
 
 
@@ -130,6 +137,8 @@ def main():
     add_parser.set_defaults(func=add_employee_command)
 
     view_parser = subparsers.add_parser("view", help="View all employees")
+    view_parser.add_argument("--page", type=int, help="Page number (for pagination)")
+    view_parser.add_argument("--limit", type=int, help="Number of records per page")
     view_parser.set_defaults(func=view_employees_command)
 
     search_parser = subparsers.add_parser("search", help="Search employees")

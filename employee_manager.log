@@ -11,3 +11,4 @@
 2026-07-05 13:39:47,008 - INFO - Employee added with ID: 7
 2026-07-05 13:39:47,008 - INFO - Imported 6 employees from new_employees.csv (skipped 0)
 2026-07-05 13:40:00,555 - INFO - Database table ensured to exist
+2026-07-05 13:55:09,779 - INFO - Database table ensured to exist
