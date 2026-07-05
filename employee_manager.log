@@ -1,0 +1,13 @@
+2026-07-05 07:36:59,158 - INFO - Database table ensured to exist
+2026-07-05 13:38:47,679 - INFO - Database table ensured to exist
+2026-07-05 13:38:47,682 - INFO - Employee added with ID: 1
+2026-07-05 13:39:08,761 - INFO - Database table ensured to exist
+2026-07-05 13:39:46,997 - INFO - Database table ensured to exist
+2026-07-05 13:39:47,004 - INFO - Employee added with ID: 2
+2026-07-05 13:39:47,005 - INFO - Employee added with ID: 3
+2026-07-05 13:39:47,005 - INFO - Employee added with ID: 4
+2026-07-05 13:39:47,006 - INFO - Employee added with ID: 5
+2026-07-05 13:39:47,007 - INFO - Employee added with ID: 6
+2026-07-05 13:39:47,008 - INFO - Employee added with ID: 7
+2026-07-05 13:39:47,008 - INFO - Imported 6 employees from new_employees.csv (skipped 0)
+2026-07-05 13:40:00,555 - INFO - Database table ensured to exist
